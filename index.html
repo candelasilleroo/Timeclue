@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TimeClue - Botella Inteligente</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<div class="promo">
+🎉 15% DE DESCUENTO EN TU PRIMERA COMPRA
+</div>
+
+<nav>
+
+<div class="logo">
+💧 <span>TimeClue</span>
+</div>
+
+<ul>
+<li><a href="#">Inicio</a></li>
+<li><a href="#">Tienda</a></li>
+<li><a href="#">Nosotros</a></li>
+<li><a href="#">Sostenibilidad</a></li>
+<li><a href="#">Contacto</a></li>
+</ul>
+
+<button id="cartBtn">
+🛒 Carrito (<span id="cartCount">0</span>)
+</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>ELIGE TU TIMECLUE</h1>
+
+<p>
+La botella inteligente que te recuerda hidratarte.
+</p>
+
+</section>
+
+<section class="products">
+
+<div class="product">
+
+<img src="img/negro.jpg" alt="TimeClue Negro">
+
+<h3>TimeClue Negro</h3>
+
+<div class="price">34,95 €</div>
+
+<ul>
+<li>Pantalla LED inteligente</li>
+<li>Recordatorios de hidratación</li>
+<li>Aislamiento térmico</li>
+<li>Batería de larga duración</li>
+</ul>
+
+<button onclick="addToCart('TimeClue Negro',34.95)">
+Añadir al carrito
+</button>
+
+</div>
+
+<div class="product">
+
+<img src="img/azul.jpg" alt="TimeClue Azul">
+
+<h3>TimeClue Azul</h3>
+
+<div class="price">34,95 €</div>
+
+<ul>
+<li>Pantalla LED inteligente</li>
+<li>Recordatorios de hidratación</li>
+<li>Aislamiento térmico</li>
+<li>Batería de larga duración</li>
+</ul>
+
+<button onclick="addToCart('TimeClue Azul',34.95)">
+Añadir al carrito
+</button>
+
+</div>
+
+<div class="product">
+
+<img src="img/blanco.jpg" alt="TimeClue Blanco">
+
+<h3>TimeClue Blanco</h3>
+
+<div class="price">34,95 €</div>
+
+<ul>
+<li>Pantalla LED inteligente</li>
+<li>Recordatorios de hidratación</li>
+<li>Aislamiento térmico</li>
+<li>Batería de larga duración</li>
+</ul>
+
+<button onclick="addToCart('TimeClue Blanco',34.95)">
+Añadir al carrito
+</button>
+
+</div>
+
+</section>
+
+<div id="cartPanel" class="cart-panel">
+
+<div class="cart-top">
+
+<h2>Tu carrito</h2>
+
+<button onclick="toggleCart()">✕</button>
+
+</div>
+
+<div id="cartItems"></div>
+
+<div class="subtotal">
+Subtotal: <span id="subtotal">0.00 €</span>
+</div>
+
+<button class="checkout-btn" onclick="showCheckout()">
+FINALIZAR PEDIDO
+</button>
+
+<p class="simulacion">
+Proyecto académico. No se realizan pagos reales.
+</p>
+
+</div>
+
+<div id="checkoutModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Finalizar pedido</h2>
+
+<form id="checkoutForm">
+
+<input type="text" placeholder="Nombre completo" required>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<input type="text" placeholder="Dirección" required>
+
+<button type="submit">
+REALIZAR PEDIDO
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+<div class="footer-content">
+
+<div>
+<h4>Información</h4>
+<p>Botellas inteligentes para una hidratación eficiente.</p>
+</div>
+
+<div>
+<h4>Ayuda</h4>
+<p>Preguntas frecuentes</p>
+</div>
+
+<div>
+<h4>Síguenos</h4>
+<p>Instagram · TikTok · LinkedIn</p>
+</div>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
